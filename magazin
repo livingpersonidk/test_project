@@ -1,0 +1,10 @@
+class Magazine
+{
+    private string name;
+    private Frequency frequency;
+    private DateTime releaseDate;
+    private int amount;
+    private Article[] articles;
+  
+
+}
