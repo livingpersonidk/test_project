@@ -40,6 +40,13 @@ namespace testZ
             get => DateOfBirth.Year;
             set => DateOfBirth = new DateTime(value, DateOfBirth.Month, DateOfBirth.Day);
         }
-
+         public override string ToString()
+        {
+         return $" Имя: {name}, Фамилия: {lastName}, Дата рождения: {DateOfBirth:dd.MM.yyyy}";
+        }
+        public virtual string ToShortString()
+        {
+        return $" Имя: {name}, Фамилия: {lastName}";
+        }
     }
 }
